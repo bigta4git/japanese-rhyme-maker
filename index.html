@@ -3,25 +3,43 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>どうでもいい一言</title>
+    <title>日本語ライムメイカー</title>
     <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
     <main class="app" aria-labelledby="app-title">
       <section class="stage">
-        <div class="badge">original loose line</div>
-        <h1 id="app-title">どうでもいい一言</h1>
-        <p class="note">本人の発言ではない、ゆるくて適当な雰囲気のオリジナル一言です。</p>
-
-        <div class="quoteBox" aria-live="polite">
-          <div class="mark" aria-hidden="true">"</div>
-          <p id="line">朝起きたらね、まず寝ぐせに今日の予定を聞くんですよ。</p>
+        <div class="titleBlock">
+          <div class="badge">Japanese rhyme maker</div>
+          <h1 id="app-title">韻ふむライムメイカー</h1>
         </div>
 
-        <button id="nextButton" type="button">
-          <span aria-hidden="true">↻</span>
-          もう一言
-        </button>
+        <form class="maker" id="rhymeForm">
+          <label class="field">
+            <span>言葉</span>
+            <input id="seedInput" type="text" value="未来" maxlength="24" autocomplete="off">
+          </label>
+
+          <label class="field">
+            <span>ノリ</span>
+            <select id="styleSelect">
+              <option value="cool">クール</option>
+              <option value="street">ストリート</option>
+              <option value="soft">やさしめ</option>
+            </select>
+          </label>
+
+          <button type="submit">作る</button>
+        </form>
+
+        <section class="result" aria-live="polite">
+          <div class="rhymeHead">
+            <p>近い響き</p>
+            <div id="tailLabel">ai</div>
+          </div>
+          <div class="chips" id="rhymeWords"></div>
+          <div class="verse" id="verse"></div>
+        </section>
       </section>
     </main>
 
