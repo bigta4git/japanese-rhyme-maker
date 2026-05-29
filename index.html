@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>どうでもいい一言</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app" aria-labelledby="app-title">
+      <section class="stage">
+        <div class="badge">original loose line</div>
+        <h1 id="app-title">どうでもいい一言</h1>
+        <p class="note">本人の発言ではない、ゆるくて適当な雰囲気のオリジナル一言です。</p>
+
+        <div class="quoteBox" aria-live="polite">
+          <div class="mark" aria-hidden="true">"</div>
+          <p id="line">朝起きたらね、まず寝ぐせに今日の予定を聞くんですよ。</p>
+        </div>
+
+        <button id="nextButton" type="button">
+          <span aria-hidden="true">↻</span>
+          もう一言
+        </button>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
